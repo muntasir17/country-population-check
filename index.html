@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country Population</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="./output.css" rel="stylesheet">
+</head>
+<body class="min-h-screen bg-gradient-to-br from-blue-100 via-teal-100 to-green-100 flex items-center justify-center px-4">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+body {
+font-family: "Poppins", sans-serif;
+}
+</style>
+<!-- npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch -->
+
+<div class="min-h-screen bg-gradient-to-br from-blue-100 via-teal-100 to-green-100 flex items-center justify-center px-4 conta">
+<div class="bg-white shadow-2xl rounded-2xl p-8 max-w-md w-full border border-teal-300">
+<h1 class="text-4xl font-extrabold text-center text-teal-700 mb-6 tracking-tight">
+🌐 Country Population</h1>
+<label class="block text-sm font-semibold text-gray-700 mb-2">Enter Country Name</label>
+<input type="text"placeholder="e.g. Bangladesh" class="countryName w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-transparent transition duration-200"/>
+<button class="btn mt-6 w-full bg-gradient-to-r from-teal-500 to-green-500 text-white font-bold py-3 rounded-xl hover:from-teal-600 hover:to-green-600 transition duration-300 shadow-lg cursor-pointer">Show Population</button>
+<h1 class="res text-center text-[17px] pt-[10px]"></h1>
+<div class="resultBox hidden mt-8 bg-gray-50 border border-dashed border-teal-300 rounded-xl p-4 text-center text-gray-700 text-lg font-medium">
+📊 Population: <span class="text-teal-600 font-bold populationValue"></span>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="https://unpkg.com/scrollreveal"></script>
+    <script src="script.js"></script>
+</body>
+</html>
